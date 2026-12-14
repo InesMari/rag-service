@@ -1,0 +1,10 @@
+{"question": "cancelOrder 这个接口是干嘛的？", "ground_truth": "cancelOrder 是 orderTF 的方法，用于订单取消操作。"}
+{"question": "订单调度的核心接口是什么？", "ground_truth": "ordDispatchTF.addOrdDispatchInfo"}
+{"question": "收入费用单管理页面用的什么接口？", "ground_truth": "incomeTF.verifyPass 和 incomeTF.verifyNoPass"}
+{"question": "调度计划管理页面的列表查询接口是什么？", "ground_truth": "scheduleService.querySchedulePage"}
+{"question": "运单终止管理页面对应的接口是什么？", "ground_truth": "ordWaybillTF.verifyOrdWaybillTerminate"}
+{"question": "自有车辆调度计划页面叫什么？", "ground_truth": "ownVehicleScheduleManage.vue"}
+{"question": "新增回单页面对应的接口是什么？", "ground_truth": "receiptsTF.insertReceipts"}
+{"question": "调度待办页面对应的接口？", "ground_truth": "scheduleService.queryUnMatchListGroupByRouteId"}
+{"question": "客户收入变更页面对应的接口？", "ground_truth": "orderTF.loadOrderIncomeChangeData"}
+{"question": "订单模块的车辆检查详情页面，用的什么接口？", "ground_truth": "ordWaybillTF.confirmOrdWaybillVehicleCheck"}

@@ -1,0 +1,5 @@
+{"source_doc": "web-05-核心业务-订单管理", "target_doc": "[web-00-项目总览.md](./web-00-项目总览.md)", "relation_type": "reference", "reason": "业务全景"}
+{"source_doc": "web-05-核心业务-订单管理", "target_doc": "[web-02-公共组件库.md](./web-02-公共组件库.md)", "relation_type": "reference", "reason": "页面使用的基础组件"}
+{"source_doc": "web-05-核心业务-订单管理", "target_doc": "[web-04-状态管理与路由.md](./web-04-状态管理与路由.md)", "relation_type": "reference", "reason": "页面跳转机制"}
+{"source_doc": "web-05-核心业务-订单管理", "target_doc": "[api-00-接口清单.md](./api-00-接口清单.md)", "relation_type": "reference", "reason": "接口事实源（`pt/ord` 分组）"}
+{"source_doc": "web-05-核心业务-订单管理", "target_doc": "api-00-接口清单.md", "relation_type": "interface_reference", "reason": "接口完整清单"}
